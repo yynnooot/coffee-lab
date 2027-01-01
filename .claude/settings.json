@@ -2,5 +2,9 @@
   "permissions": {
     "deny": ["Read(./.env)", "Read(./.env.local)"],
     "ask": ["Bash(git push *)"]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
   }
 }
